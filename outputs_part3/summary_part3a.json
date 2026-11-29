@@ -1,0 +1,39 @@
+{
+  "ease_config": {
+    "lam": 750
+  },
+  "n_test_users": 5821,
+  "n_users_with_history": 5821,
+  "pool": 100,
+  "distance": "cosine distance on 18-dim multi-hot genre vectors",
+  "genres_per_item_mean": 1.6708041429519653,
+  "head_items": 741,
+  "activity_median": 89.0,
+  "entropy_median": 2.1008315086364746,
+  "operating_points": {
+    "max ILD within 2% relative NDCG loss": {
+      "lam": 0.8,
+      "ndcg": 0.1015017523059809,
+      "ild": 0.7186599373817444,
+      "coverage": 0.2180248246087426,
+      "gini": 0.9474479370290849,
+      "calib_kl": 0.5348585247993469
+    },
+    "max ILD within 5% relative NDCG loss": {
+      "lam": 0.7,
+      "ndcg": 0.09872995789140297,
+      "ild": 0.7621394991874695,
+      "coverage": 0.21559633027522937,
+      "gini": 0.9486581744846456,
+      "calib_kl": 0.49685460329055786
+    },
+    "max ILD within 10% relative NDCG loss": {
+      "lam": 0.6,
+      "ndcg": 0.09454639238299863,
+      "ild": 0.8145365118980408,
+      "coverage": 0.21478683216405828,
+      "gini": 0.9499973067720175,
+      "calib_kl": 0.4844400882720947
+    }
+  }
+}

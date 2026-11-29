@@ -1,0 +1,7 @@
+lam,group,n_users,hits_change,mean_tail_relevant_items,recall_contribution
+0.8,users who lose tail hits,16,-16,8.1875,-0.0017500893951244733
+0.8,users who gain tail hits,14,14,12.142857142857142,0.0005706694309376031
+0.8,all users with a relevant tail item,4251,-2,4.568101623147495,-0.0011794199641868704
+0.5,users who lose tail hits,38,-38,8.18421052631579,-0.004102215839791803
+0.5,users who gain tail hits,53,53,13.528301886792454,0.002403992680424115
+0.5,all users with a relevant tail item,4251,15,4.568101623147495,-0.001698223159367689
