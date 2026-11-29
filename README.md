@@ -8,8 +8,8 @@ Course project, Recommender Systems (Tampere University). A fully reproducible p
 
 |  |  |
 |---|---|
-| **Team** | `<team name>` |
-| **Members** | `<your name>` (individual project, approved by the course staff) |
+| **Team** | `<Group 26>` |
+| **Members** | `<Siva Sandeep Atmakuru>` (individual project, approved by the course staff) |
 | **Part 3 track** | A - diversity and popularity bias |
 | **Seeds** | 42 (tuning, bootstrap); 42-46 for ALS, BPR and the sparsity subsamples. EASE, kNN and MMR are deterministic. |
 
